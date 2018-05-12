@@ -1,5 +1,10 @@
-So, nice to meet u here.  
-This SYS is developed by a senior student in GZ, which is used for the moral educational score management of a high school.  
+# Introduction
+专为学校而设计的德育分管理程式，基于php进行开发。
+使用mysql 5.7版本
 
-For security and compatible reasons, I chosen MySQL 5.7 as the default version of my database.  
-For PHP's version, it's all up to u.
+# Addtion
+由于返回数据时调用了一个高频率sql查询函数，对数据库网络要求较高，最好部署在local
+
+# License
+基于MIT协议开源。
+任何个人及组织皆可二次开发该程式，但必须标明出处。
